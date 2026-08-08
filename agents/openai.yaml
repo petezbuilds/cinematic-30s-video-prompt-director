@@ -1,0 +1,5 @@
+interface:
+  display_name: "30秒电影视频提示词导演"
+  short_description: "用视觉复杂、逻辑简单的方法生成可直接粘贴的30秒电影视频提示词"
+  default_prompt: "Use $cinematic-30s-video-prompt-director to turn this character, image, concept, or draft into one complete generation-ready 30-second cinematic video prompt with a simple causal line, a clear twist, continuity locks, synchronized sound, and tailored exclusions."
+
